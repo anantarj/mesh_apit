@@ -1,0 +1,4 @@
+comparison,metric,test,statistic,p_value,mean_diff_m,ci_low,ci_high
+Mesh-APIT full vs Classical APIT,mean,paired_t,-15.60,0.00010,-94.7,-111.5,-77.8
+Mesh-APIT full vs Classical APIT,p95,paired_t,-10.74,0.00043,-166.3,-209.2,-123.3
+Mesh-APIT full vs Classical APIT,mean,wilcoxon,0,0.031,,,

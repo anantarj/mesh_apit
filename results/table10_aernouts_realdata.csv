@@ -1,0 +1,5 @@
+method,mean_m,median_m,p95_m,cpu_ms
+W-Centroid,544.0,424.9,1320.1,0.013
+DV-Hop,889.3,511.7,2508.5,0.069
+Classical APIT,568.1,429.8,1448.9,0.128
+Mesh-APIT coarse,579.2,445.0,1376.8,0.108

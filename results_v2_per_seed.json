@@ -1,0 +1,257 @@
+[
+  {
+    "w_centroid": {
+      "mean_error": 815.5069982935544,
+      "p95_error": 1989.3627389243359,
+      "cpu_ms": 0.024435641232735686,
+      "packets": 4.7855,
+      "active_anchors": 4.7855
+    },
+    "dvhop": {
+      "mean_error": 1329.0303766453414,
+      "p95_error": 2904.57600551693,
+      "cpu_ms": 0.20853763373290551,
+      "packets": 4.7855,
+      "active_anchors": 4.7855
+    },
+    "classical_apit": {
+      "mean_error": 1018.8897136707703,
+      "p95_error": 2305.385393216206,
+      "cpu_ms": 0.7297316236735141,
+      "packets": 4.7855,
+      "active_anchors": 4.7855
+    },
+    "adaptive_grid_apit": {
+      "mean_error": 1018.8897136707703,
+      "p95_error": 2305.3853932162046,
+      "cpu_ms": 0.6470762906149806,
+      "packets": 4.7855,
+      "active_anchors": 4.7855
+    },
+    "opt_aug_apit": {
+      "mean_error": 1003.7257621738377,
+      "p95_error": 2287.080125972074,
+      "cpu_ms": 5.875906579136629,
+      "packets": 4.7855,
+      "active_anchors": 4.7855
+    },
+    "mesh_apit_coarse": {
+      "mean_error": 941.3020119130102,
+      "p95_error": 2160.9273691331305,
+      "cpu_ms": 3.6614458292379926,
+      "packets": 4.7855,
+      "active_anchors": 4.7855
+    },
+    "mesh_apit_full": {
+      "mean_error": 928.1036174573819,
+      "p95_error": 2150.8392596299095,
+      "cpu_ms": 4.2037015649693785,
+      "packets": 4.7855,
+      "active_anchors": 4.7855
+    }
+  },
+  {
+    "w_centroid": {
+      "mean_error": 740.3273571847911,
+      "p95_error": 1720.0091705964041,
+      "cpu_ms": 0.023818004029130355,
+      "packets": 4.8676111111111116,
+      "active_anchors": 4.8676111111111116
+    },
+    "dvhop": {
+      "mean_error": 1297.9861245795776,
+      "p95_error": 2760.684775019773,
+      "cpu_ms": 0.2071252411454528,
+      "packets": 4.8676111111111116,
+      "active_anchors": 4.8676111111111116
+    },
+    "classical_apit": {
+      "mean_error": 923.8922619086788,
+      "p95_error": 2031.2154475202574,
+      "cpu_ms": 0.7774236599733639,
+      "packets": 4.8676111111111116,
+      "active_anchors": 4.8676111111111116
+    },
+    "adaptive_grid_apit": {
+      "mean_error": 923.8922619086788,
+      "p95_error": 2031.2154475202574,
+      "cpu_ms": 0.6887845282795347,
+      "packets": 4.8676111111111116,
+      "active_anchors": 4.8676111111111116
+    },
+    "opt_aug_apit": {
+      "mean_error": 899.4987942577833,
+      "p95_error": 1984.6786861408145,
+      "cpu_ms": 5.991295197165325,
+      "packets": 4.8676111111111116,
+      "active_anchors": 4.8676111111111116
+    },
+    "mesh_apit_coarse": {
+      "mean_error": 867.7581358175679,
+      "p95_error": 1943.3468690055956,
+      "cpu_ms": 3.7468593347778856,
+      "packets": 4.8676111111111116,
+      "active_anchors": 4.8676111111111116
+    },
+    "mesh_apit_full": {
+      "mean_error": 846.1357840523923,
+      "p95_error": 1895.5888176570847,
+      "cpu_ms": 4.295812076088623,
+      "packets": 4.8676111111111116,
+      "active_anchors": 4.8676111111111116
+    }
+  },
+  {
+    "w_centroid": {
+      "mean_error": 793.454856628104,
+      "p95_error": 1779.4326808259043,
+      "cpu_ms": 0.021413355494991668,
+      "packets": 4.901555555555555,
+      "active_anchors": 4.901555555555555
+    },
+    "dvhop": {
+      "mean_error": 1275.5059986783822,
+      "p95_error": 2782.9884881817807,
+      "cpu_ms": 0.19925958455132786,
+      "packets": 4.901555555555555,
+      "active_anchors": 4.901555555555555
+    },
+    "classical_apit": {
+      "mean_error": 967.9487012908645,
+      "p95_error": 2075.595103502054,
+      "cpu_ms": 0.7673689610205151,
+      "packets": 4.901555555555555,
+      "active_anchors": 4.901555555555555
+    },
+    "adaptive_grid_apit": {
+      "mean_error": 967.9487012908645,
+      "p95_error": 2075.595103502053,
+      "cpu_ms": 0.726705104395579,
+      "packets": 4.901555555555555,
+      "active_anchors": 4.901555555555555
+    },
+    "opt_aug_apit": {
+      "mean_error": 950.6483465188729,
+      "p95_error": 2046.05822070204,
+      "cpu_ms": 5.996276263542111,
+      "packets": 4.901555555555555,
+      "active_anchors": 4.901555555555555
+    },
+    "mesh_apit_coarse": {
+      "mean_error": 888.7548185386582,
+      "p95_error": 1969.292716023896,
+      "cpu_ms": 3.2055025099705543,
+      "packets": 4.901555555555555,
+      "active_anchors": 4.901555555555555
+    },
+    "mesh_apit_full": {
+      "mean_error": 877.2418698821359,
+      "p95_error": 1930.7589824451177,
+      "cpu_ms": 3.756859280555444,
+      "packets": 4.901555555555555,
+      "active_anchors": 4.901555555555555
+    }
+  },
+  {
+    "w_centroid": {
+      "mean_error": 731.465899251152,
+      "p95_error": 1629.719258203819,
+      "cpu_ms": 0.02115950616684535,
+      "packets": 4.8835,
+      "active_anchors": 4.8835
+    },
+    "dvhop": {
+      "mean_error": 1230.4131064697253,
+      "p95_error": 2600.419904467935,
+      "cpu_ms": 0.1984715446693978,
+      "packets": 4.8835,
+      "active_anchors": 4.8835
+    },
+    "classical_apit": {
+      "mean_error": 930.3574518018496,
+      "p95_error": 2023.5445004714575,
+      "cpu_ms": 0.789865159224266,
+      "packets": 4.8835,
+      "active_anchors": 4.8835
+    },
+    "adaptive_grid_apit": {
+      "mean_error": 930.3574518018496,
+      "p95_error": 2023.5445004714575,
+      "cpu_ms": 0.7364595919465905,
+      "packets": 4.8835,
+      "active_anchors": 4.8835
+    },
+    "opt_aug_apit": {
+      "mean_error": 904.7927692160711,
+      "p95_error": 1983.3604096362417,
+      "cpu_ms": 5.991240062731474,
+      "packets": 4.8835,
+      "active_anchors": 4.8835
+    },
+    "mesh_apit_coarse": {
+      "mean_error": 849.3862312557584,
+      "p95_error": 1843.0610356494196,
+      "cpu_ms": 3.62294694028646,
+      "packets": 4.8835,
+      "active_anchors": 4.8835
+    },
+    "mesh_apit_full": {
+      "mean_error": 830.855828438847,
+      "p95_error": 1800.6633494452024,
+      "cpu_ms": 4.167965779813433,
+      "packets": 4.8835,
+      "active_anchors": 4.8835
+    }
+  },
+  {
+    "w_centroid": {
+      "mean_error": 903.4077682296868,
+      "p95_error": 2244.393187931565,
+      "cpu_ms": 0.02134801901087889,
+      "packets": 4.684222222222222,
+      "active_anchors": 4.684222222222222
+    },
+    "dvhop": {
+      "mean_error": 1401.5254227452435,
+      "p95_error": 3041.627600135283,
+      "cpu_ms": 0.19309115919653172,
+      "packets": 4.684222222222222,
+      "active_anchors": 4.684222222222222
+    },
+    "classical_apit": {
+      "mean_error": 1116.9822323847202,
+      "p95_error": 2558.631948853915,
+      "cpu_ms": 0.7126358818851359,
+      "packets": 4.684222222222222,
+      "active_anchors": 4.684222222222222
+    },
+    "adaptive_grid_apit": {
+      "mean_error": 1116.9822323847202,
+      "p95_error": 2558.6319488539148,
+      "cpu_ms": 0.6966219348962315,
+      "packets": 4.684222222222222,
+      "active_anchors": 4.684222222222222
+    },
+    "opt_aug_apit": {
+      "mean_error": 1095.8083936425649,
+      "p95_error": 2528.189511286143,
+      "cpu_ms": 5.6531381550933775,
+      "packets": 4.684222222222222,
+      "active_anchors": 4.684222222222222
+    },
+    "mesh_apit_coarse": {
+      "mean_error": 1018.2913546617507,
+      "p95_error": 2399.6991523174943,
+      "cpu_ms": 4.034551071459039,
+      "packets": 4.684222222222222,
+      "active_anchors": 4.684222222222222
+    },
+    "mesh_apit_full": {
+      "mean_error": 1002.4179928714447,
+      "p95_error": 2385.1720762275586,
+      "cpu_ms": 4.557608883567607,
+      "packets": 4.684222222222222,
+      "active_anchors": 4.684222222222222
+    }
+  }
+]

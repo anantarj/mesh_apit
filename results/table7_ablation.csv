@@ -1,0 +1,5 @@
+configuration,norm_mean,norm_p95,norm_cpu
+Full Mesh-APIT,1.00,1.00,1.00
+No PSO,1.02,1.02,0.83
+No centroid cache,1.09,1.06,0.22
+Uniform mesh 150m,0.99,1.00,1.40
