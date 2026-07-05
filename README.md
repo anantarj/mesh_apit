@@ -2,7 +2,7 @@
 
 Reference implementation, evaluation pipeline, and per-seed results for the paper
 "Mesh-APIT: Adaptive Triangular-Mesh Localization with Per-Candidate RSSI Filtering
-for Sparse Vehicular IoT Networks" (Ranjan & Jha).
+for Sparse Vehicular IoT Networks" (Main and Corresponding Author: Ananta Ranjan; Supervisor: V. K. Jha).
 
 ## Contents
 - `mesh_apit_benchmark.py`  — synthetic benchmark (SUMO/ns-3 pipeline, 5×600 cycles)
